@@ -1,0 +1,3 @@
+TURBO_TOKEN=replace-with-strong-token
+# Optional: set this and enable `remoteCache.signature=true` in turbo.json
+# TURBO_REMOTE_CACHE_SIGNATURE_KEY=replace-with-strong-signing-secret

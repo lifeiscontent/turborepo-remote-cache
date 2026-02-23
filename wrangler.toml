@@ -1,0 +1,9 @@
+name = "turborepo-remote-cache"
+main = "src/index.ts"
+compatibility_date = "2026-02-23"
+
+# Create this bucket first:
+# wrangler r2 bucket create turbo-remote-cache
+[[r2_buckets]]
+binding = "CACHE_BUCKET"
+bucket_name = "turbo-remote-cache"

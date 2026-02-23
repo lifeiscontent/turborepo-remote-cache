@@ -1,0 +1,19 @@
+{
+  "name": "turborepo-remote-cache-worker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cloudflare-compatible self-hosted remote cache for Turborepo",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "tsc --noEmit",
+    "r2:lifecycle:apply": "./scripts/set-r2-lifecycle.sh",
+    "r2:lifecycle:list": "wrangler r2 bucket lifecycle list turbo-remote-cache"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260215.0",
+    "typescript": "^5.9.2",
+    "wrangler": "^4.10.0"
+  }
+}
